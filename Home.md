@@ -4,7 +4,7 @@
 3. [Book- and chapter metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Book-and-chapter-metadata)
 4. [Object metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Object-metadata)
 5. [Extracting citation data for submission to CrossRef's cited-by service](https://github.com/OpenBookPublishers/XML-last/wiki/Extracting-citation-data)
-6. The simplePrint schema and TEIPublisher
+6. The simplePrint
 
 # OBP Publishing workflow overview
 The standard production workflow at Open Book Publishers is summarised in the graph below.
