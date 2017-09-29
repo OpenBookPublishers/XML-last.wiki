@@ -129,9 +129,9 @@ The template also features two different table styles, and two cell styles. 'Vis
 
 # Embedded objects and interactivity
 ## Inserting image, audio and video files
-Make sure each object is __anchored__ to its insertion point in the text, which should never be at the very beginning of the document. Inserting any embedded object before 'heading1' will in fact prevent a smooth conversion to XML.
+Make sure each of these 'objects' is __anchored__ to its insertion point in the text, which should never be at the very beginning of the document. Inserting any embedded object before 'heading1' will in fact prevent a smooth conversion to XML.
 
-Audio a video files must also be preceded by an image, possibly identical to the poster image selected for that media. The image should be superimposed to the media frame to insure a pleasant layout on all supports where the embedded media cannot be played.
+Audio a video files must also be immediately preceded by an image, possibly identical to the poster image selected for that media. The image should be superimposed to the media frame to insure a pleasant layout on all supports where the embedded media cannot be played.
 
 ## Inserting links
 The internet protocol (http:// or https://) must always appear at the start of the URL or external links will be mistakenly identified as cross-references during epub export.
@@ -139,3 +139,4 @@ The internet protocol (http:// or https://) must always appear at the start of t
 DOIs should be included as full links, as recommended by CrossRef (https://www.crossref.org/display-guidelines/): https://doi.org/10.xxxxx/xxxxx.
 
 # Exporting to epub
+The book should be exported to a __reflowable epub 3.0__. It is recommended to validate the epub using epubcheck (see http://www.daisy.org/daisypedia/how-validate-epub-files-epubcheck-overview) as this will help spotting common mistakes that may prevent a correct conversion to XML.
