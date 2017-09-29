@@ -2,4 +2,6 @@ TEI SimplePrint is an entry-level customization of the TEI Guidelines: http://ww
 
 The only change has been the addition of the TEI element `<media>`, understandably not included in the original customisation. Occurring inside the `<figure>` element, `<media>` (with its attributes `mimeType` and `url`) has been used to tag audio and video files embedded in the book content. 
 
-offer out-of-the-box tools for conversion to formats such as to HTML, epub and PDF
+The TEI simplePrint project is developing TEI Publisher, an out-of-the-box app for conversion to HTML, epub and PDF: http://teipublisher.com/exist/apps/tei-publisher/index.html
+
+You can read more about TEI Publisher at http://teipublisher.com/exist/apps/tei-publisher/doc/documentation.xml?odd=documentation.odd
