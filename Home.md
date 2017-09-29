@@ -3,7 +3,7 @@
 2. [A quick description of content conversion](https://github.com/OpenBookPublishers/XML-last/wiki/A-quick-description-of-content-conversion)
 3. [Book- and chapter metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Book-and-chapter-metadata)
 4. [Object metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Object-metadata)
-5. Extracting citation data for submission to CrossRef's cited-by service
+5. [Extracting citation data for submission to CrossRef's cited-by service](https://github.com/OpenBookPublishers/XML-last/wiki/Extracting-citation-data)
 6. The simplePrint schema and TEIPublisher
 
 # OBP Publishing workflow overview
