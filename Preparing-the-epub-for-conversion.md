@@ -128,6 +128,7 @@ The conversion to XML works by __inferring the nature of a text block from the s
     <p class="quote-first-para">A blockquote</p>
 
 These classes are then used to build the XML elements:
+
     <hi rendition="simple:italic">Some italicised text</hi>
     <quote>A blockquote</quote>
 
