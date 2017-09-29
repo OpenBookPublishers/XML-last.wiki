@@ -1,1 +1,1 @@
-Go to the next section
+[Go to the next section](https://github.com/OpenBookPublishers/XML-last/wiki/Preparing-the-epub-for-conversion)
