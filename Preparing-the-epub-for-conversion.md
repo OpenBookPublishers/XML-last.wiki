@@ -123,12 +123,13 @@ back-page-text | Back page: justified text
 back-page-text-centered | Back page: centered text
 
 The conversion to XML works by __inferring the nature of a text block from the style that has been used to format it__. Styles are recorded in the input XHTML as follows:
-```<span class="italic">Some italicised text</span>```
-```<p class="quote-first-para">A blockquote</p>```
+
+    <span class="italic">Some italicised text</span>
+    <p class="quote-first-para">A blockquote</p>
 
 These classes are then used to build the XML elements:
-```<hi rendition="simple:italic">Some italicised text</hi>```
-```<quote>A blockquote</quote>```
+    <hi rendition="simple:italic">Some italicised text</hi>
+    <quote>A blockquote</quote>
 
 Note that two or more styles may be equivalent in terms of layout but record very different textual functions (and therefore be converted to very different XML elements):
 ```<p class="signature"> = <signed>```
