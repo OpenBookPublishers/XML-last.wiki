@@ -1,10 +1,10 @@
 ## Contents
-* [Preparing the epub for conversion](https://github.com/OpenBookPublishers/XML-last/wiki/Preparing-the-epub-for-conversion)
-* [A quick description of content conversion](https://github.com/OpenBookPublishers/XML-last/wiki/A-quick-description-of-content-conversion)
-* Book- and chapter-level metadata
-* Object-level metadata
-* Extracting citation data for submission to CrossRef's cited-by service
-* The simplePrint schema and TEIPublisher
+1. [Preparing the epub for conversion](https://github.com/OpenBookPublishers/XML-last/wiki/Preparing-the-epub-for-conversion)
+2. [A quick description of content conversion](https://github.com/OpenBookPublishers/XML-last/wiki/A-quick-description-of-content-conversion)
+3. Book- and chapter-level metadata
+4. Object-level metadata
+5. Extracting citation data for submission to CrossRef's cited-by service
+6. The simplePrint schema and TEIPublisher
 
 ## OBP Publishing workflow overview
 The standard production workflow at Open Book Publishers is summarised in the graph below.
