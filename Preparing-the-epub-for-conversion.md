@@ -1,7 +1,7 @@
 # Creating the InDesign documents
 The instructions below must be followed closely for the conversion to work and to produce valid XML TEI files.
 
-The text must be organised into a collection of InDesign __documents__ (file extension: __ .indd__ ) listed in a specific order within a __book__ (file extension: __ .indb__ ). Each document corresponds to a section of text that is considered as a separate unit. From a technical standpoint, a document will correspond to a single input XHTML file in the epub and to a single output XML file. Documents must be named according to the following list of filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
+The text must be organised into a collection of InDesign __documents__ (file extension: __.indd__) listed in a specific order within a __book__ (file extension: __.indb__ ). Each document corresponds to a section of text that is considered as a separate unit. From a technical standpoint, a document will correspond to a single input XHTML file in the epub and to a single output XML file. Documents must be named according to the following list of filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
 
 FILENAME | TYPE OF SECTION
 --------------- | ---------------
