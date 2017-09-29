@@ -15,3 +15,5 @@ On the other hand, when `<bibl>` does not contain a DOI it is converted into a <
     </citation>
 
 The element `<unstructured_citation>` has been chosen over `<structured_citation>` because the task of inferring structured information from text formatting is excessively error-prone.
+
+See https://support.crossref.org/hc/en-us/articles/215578403 for more on adding references to a CrossRef's metadata record.
