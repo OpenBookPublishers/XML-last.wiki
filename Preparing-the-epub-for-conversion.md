@@ -122,4 +122,20 @@ back-page-title | Back page: main heading
 back-page-text | Back page: justified text
 back-page-text-centered | Back page: centered text
 
+During pagination you may sometimes need to modify the text without necessarily modifying the corresponding paragraph or character style. For example, you may want to locally decrease character spacing to fit a chunk of text on one single line, or add more blank space before one particular image to centre it vertically on the page. In these instances it is possible and encouraged to use overrides (or local styling) to fine-tune how text and images will appear in the printed book. Remember, however, that overrides cannot be used to record any meaningful aspect or function in the text because they will be automatically discarded during the last stages of the book production leading to XML conversion.
+
+## Table styles
+The template also features two different table styles, and two cell styles. 'Visible-table' and 'visible-cell' should be used for actual tables, while 'invisible-table' and 'invisible-cell' can be used in any other context where a tabular format is required (eg table of contents, list of illustrations, complex multi-column layout etc.). Note that these styles apply to tables and cells only, and not to the text they contain.
+
+# Embedded objects and interactivity
+## Inserting image, audio and video files
+Make sure each object is __anchored__ to its insertion point in the text, which should never be at the very beginning of the document. Inserting any embedded object before 'heading1' will in fact prevent a smooth conversion to XML.
+
+Audio a video files must also be preceded by an image, possibly identical to the poster image selected for that media. The image should be superimposed to the media frame to insure a pleasant layout on all supports where the embedded media cannot be played.
+
+## Inserting links
+The internet protocol (http:// or https://) must always appear at the start of the URL or external links will be mistakenly identified as cross-references during epub export.
+
+DOIs should be included as full links, as recommended by CrossRef (https://www.crossref.org/display-guidelines/): https://doi.org/10.xxxxx/xxxxx.
+
 # Exporting to epub
