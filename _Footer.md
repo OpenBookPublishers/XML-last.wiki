@@ -1,1 +1,1 @@
-[Back to the beginning](https://github.com/OpenBookPublishers/XML-last/wiki)
+[Back to Home](https://github.com/OpenBookPublishers/XML-last/wiki)
