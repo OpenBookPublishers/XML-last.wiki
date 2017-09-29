@@ -6,7 +6,7 @@
 
 3. [Book- and chapter metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Book-and-chapter-metadata)
 
-4. [Object-level metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Object-level-metadata)
+4. [Object metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Object-metadata)
 
 5. Extracting citation data for submission to CrossRef's cited-by service
 
