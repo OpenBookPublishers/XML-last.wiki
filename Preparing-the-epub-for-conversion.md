@@ -1,7 +1,7 @@
-## Preparing the InDesign documents
+## Creating the InDesign documents
 The instructions below must be followed closely for the conversion tool to function as expected.
 
-The text of the publication must be organised into a collection of InDesign __documents__ (file extension: __ .indd__ ) listed in a specific order within a __book__ (file extension: __ .indb__ ). Each document should correspond to a block of content that is considered as a separate unit. From a technical standpoint, a document will correspond to a single input XHTML file in the epub and to a single output XML file. Documents must be named according to the following list of filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
+The text must be organised into a collection of InDesign __documents__ (file extension: __ .indd__ ) listed in a specific order within a __book__ (file extension: __ .indb__ ). Each document corresponds to a section of text that is considered as a separate unit. From a technical standpoint, a document will correspond to a single input XHTML file in the epub and to a single output XML file. Documents must be named according to the following list of filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
 
 FILENAME | TYPE OF SECTION
 --------------- | ---------------
@@ -25,6 +25,12 @@ ch1 | Chapter 1
 [bibliography] | [Bibliography]
 [index] | [Index]
 back-page | Back page
+
+Each document (encoded in a separate XHTML file) will be converted into one single XML TEI file featuring its own `<header>` and `<body>`. These files will then be merged into one single file that spans the entire book using the `<TEIcorpus>` element.
+
+Although describing a book as a corpus may seem counter-intuitive, we find this approach particularly interesting. Not only it puts emphasis on the modular nature of academic publication (especially, but not solely, of edited books) but it also makes possible to retain all section-level metadata right at the start of the content they refer to. This is particular important as each section may be authored by a different group and may be licensed differently from other sections and from the book as a whole.
+
+## Styling the InDesign documents
 
 __ID-document-TEMPLATE.indt__ (see the ' documents and templates' folder) groups all the styles needed to format the majority of OBP humanities monographs. Style names have been chosen to be self-explanatory and easy to use. While style specifications can and should change to match the house style, their names must remain the same.
 
@@ -116,4 +122,18 @@ back-page-title | Back page: main heading
 back-page-text | Back page: justified text
 back-page-text-centered | Back page: centered text
 
-The conversion to XML works by __inferring the nature of a text block from the style that has been used to format it__. The paragraph style called “signature”, for example, may be virtually identical to “short-ref” in terms of formatting. The use of two separate styles allows the recording of their rather different __function__ within the text so that this difference can be recovered at the time of conversion.
+The conversion to XML works by __inferring the nature of a text block from the style that has been used to format it__. Styles are recorded in the input XHTML as follows:
+`<span class="italic">Some italicised text</span>`
+`<p class="quote-first-para">A blockquote</p>`
+
+These classes are then used to build the XML elements:
+`<hi rendition="simple:italic">Some italicised text</hi>`
+`<quote>A blockquote</quote>`
+
+Note that two or more styles may be equivalent in terms of layout but record very different textual functions (and therefore be converted to very different XML elements):
+<p class="signature">` ===== `<signed>`
+`<p class="short-ref">` ===== `<label type="short-reference">`
+
+In many more instances, however, a formatting difference that is relevant when a text is prepared for a print or electronic display ceases to be relevant in the XML:
+<p class="first-para">` ===== `<p>
+<p class="other-para">` ===== `<p>
