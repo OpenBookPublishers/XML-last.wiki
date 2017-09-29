@@ -1,6 +1,6 @@
 ## Preparing the InDesign documents
 The instructions below must be followed closely for the conversion tool to function as expected.
-The publication must be organised into a collection of InDesign documents (file extension: .indd) listed in a specific order within a book (file extension: .indb). Each document should correspond to a block of content that is considered as a separate unit. From a technical standpoint, a document will correspond to a one input XHTML file in the epub and to one output XML file. Documents must be named according to the following list of accepted filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
+The text of the publication must be organised into a collection of InDesign __documents__ (file extension: .indd) listed in a specific order within a __book__ (file extension: .indb). Each document should correspond to a block of content that is considered as a separate unit. From a technical standpoint, a document will correspond to a single input XHTML file in the epub and to a single output XML file. Documents must be named according to the following list of filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
 
 FILENAME | TYPE OF SECTION
 -------- | --------------
@@ -25,7 +25,7 @@ ch1 | Chapter 1
 [index] | [Index]
 back-page | Back page
 
-ID-document-TEMPLATE.indt contains all the styles needed to format the majority of monographs in the humanities. Style names have been chosen to be self-explanatory and easy to use. While style specifications can and should be changed to match the house style, their names need to remain the same.
+__ID-document-TEMPLATE.indt__ (see the ' documents and templates' folder) groups all the styles needed to format the majority of OBP humanities monographs. Style names have been chosen to be self-explanatory and easy to use. While style specifications can and should change to match the house style, their names must remain the same.
 
 ### Character Styles
 CHARACTER STYLE | TEXT FEATURE
