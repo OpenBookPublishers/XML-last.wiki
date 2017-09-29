@@ -4,7 +4,7 @@
 
 2. [A quick description of content conversion](https://github.com/OpenBookPublishers/XML-last/wiki/A-quick-description-of-content-conversion)
 
-3. [Book- and chapter-level metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Book-and-chapter-metadata)
+3. [Book- and chapter metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Book-and-chapter-metadata)
 
 4. [Object-level metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Object-level-metadata)
 
