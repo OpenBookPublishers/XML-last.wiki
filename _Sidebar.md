@@ -1,11 +1,11 @@
-[Preparing the epub for conversion](https://github.com/OpenBookPublishers/XML-last/wiki/Preparing-the-epub-for-conversion)
+1. [Preparing the epub for conversion](https://github.com/OpenBookPublishers/XML-last/wiki/Preparing-the-epub-for-conversion)
 
-[A quick description of content conversion](https://github.com/OpenBookPublishers/XML-last/wiki/A-quick-description-of-content-conversion)
+2. [A quick description of content conversion](https://github.com/OpenBookPublishers/XML-last/wiki/A-quick-description-of-content-conversion)
 
-Book- and chapter-level metadata
+3. Book- and chapter-level metadata
 
-Object-level metadata
+4. Object-level metadata
 
-Extracting citation data for submission to CrossRef's cited-by service
+5. Extracting citation data for submission to CrossRef's cited-by service
 
-The simplePrint schema and TEIPublisher
+6. The simplePrint schema and TEIPublisher
