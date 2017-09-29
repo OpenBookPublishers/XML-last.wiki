@@ -1,4 +1,4 @@
-## Creating the InDesign documents
+# Creating the InDesign documents
 The instructions below must be followed closely for the conversion tool to function as expected.
 
 The text must be organised into a collection of InDesign __documents__ (file extension: __ .indd__ ) listed in a specific order within a __book__ (file extension: __ .indb__ ). Each document corresponds to a section of text that is considered as a separate unit. From a technical standpoint, a document will correspond to a single input XHTML file in the epub and to a single output XML file. Documents must be named according to the following list of filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
@@ -30,11 +30,11 @@ Each document (encoded in a separate XHTML file) will be converted into one sing
 
 Although describing a book as a corpus may seem counter-intuitive, we find this approach particularly interesting. Not only it puts emphasis on the modular nature of academic publication (especially, but not solely, of edited books) but it also makes possible to retain all section-level metadata right at the start of the content they refer to. This is particular important as each section may be authored by a different group and may be licensed differently from other sections and from the book as a whole.
 
-## Styling the InDesign documents
+# Styling the InDesign documents
 
 __ID-document-TEMPLATE.indt__ (see the 'documents and templates' folder) groups all the styles needed to format the majority of OBP humanities monographs. Style names have been chosen to be self-explanatory and easy to use. While style specifications can and should change to match the house style, their names must remain the same.
 
-### Character Styles
+## Character Styles
 CHARACTER STYLE | TEXT FEATURE
 --------------- | ------------
 italic | Italicised text
@@ -51,7 +51,7 @@ strikethrough | Strikethrough text
 strikethrough-italic | Strikethrough, italicised text
 line-number | Line numbers in poems 
 
-### Paragraph Styles
+## Paragraph Styles
 
 PARAGRAPH STYLE | TYPE OF TEXT BLOCK
 --------------- | ------------------
@@ -122,4 +122,4 @@ back-page-title | Back page: main heading
 back-page-text | Back page: justified text
 back-page-text-centered | Back page: centered text
 
-## Exporting to epub
+# Exporting to epub
