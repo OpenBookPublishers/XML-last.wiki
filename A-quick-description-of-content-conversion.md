@@ -10,7 +10,7 @@ These classes are then used to build the XML elements:
 
 Note that two or more styles may be equivalent in terms of layout specifications (font face, font size, spacing, etc.) but record very different textual functions (and therefore be converted to very different XML elements):
 
-    <p class="signature"> = <signed>
+    <p class="signature"> => <signed>
     <p class="short-ref">` = <label type="short-reference">
 
 In many more instances, however, a formatting difference that is relevant when a text is prepared for a print or electronic display ceases to be relevant in the XML:
