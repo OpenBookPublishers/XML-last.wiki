@@ -34,7 +34,8 @@ Although describing a book as a corpus may seem counter-intuitive, we find this 
 
 # Styling the InDesign documents
 
-__ID-document-TEMPLATE.indt__ (see the 'documents and templates' folder) groups all the styles needed to format the majority of OBP humanities monographs. Style names have been chosen to be self-explanatory and easy to use. While style specifications can and should change to match the house style, their names must remain the same.
+__ID-document-TEMPLATE.indt__ (see [documents and templates/ID-document-TEMPLATE.indt
+](https://github.com/OpenBookPublishers/XML-last/blob/master/documents%20and%20templates/ID-document-TEMPLATE.indt)) groups all the styles needed to format the majority of OBP humanities monographs. Style names have been chosen to be self-explanatory and easy to use. While style specifications can and should change to match the house style, their names must remain the same.
 
 ## Character Styles
 CHARACTER STYLE | TEXT FEATURE
