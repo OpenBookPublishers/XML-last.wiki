@@ -1,9 +1,9 @@
 ## Preparing the InDesign documents
 The instructions below must be followed closely for the conversion tool to function as expected.
-The text of the publication must be organised into a collection of InDesign __documents__ (file extension: .indd) listed in a specific order within a __book__ (file extension: .indb). Each document should correspond to a block of content that is considered as a separate unit. From a technical standpoint, a document will correspond to a single input XHTML file in the epub and to a single output XML file. Documents must be named according to the following list of filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
+The text of the publication must be organised into a collection of InDesign __documents__ (file extension: __ .indd__ ) listed in a specific order within a __book__ (file extension: __ .indb__ ). Each document should correspond to a block of content that is considered as a separate unit. From a technical standpoint, a document will correspond to a single input XHTML file in the epub and to a single output XML file. Documents must be named according to the following list of filenames. Their order within the book can differ from the one outlined below. Square brackets indicate that document may not occur within a book:
 
 FILENAME | TYPE OF SECTION
--------- | --------------
+--------------- | ---------------
 half-title | Half title page
 title | Title page
 copyright | Copyright page
