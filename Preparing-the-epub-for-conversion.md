@@ -28,7 +28,7 @@ ch1 | Chapter 1
 [index] | [Index]
 back-page | Back page
 
-Each document will be converted into one single XML TEI file featuring its own `<header>` and `<body>`. These files will then be merged into one single file that spans the entire book using the `<TEIcorpus>` element.
+Each of these documents will be converted into one single XML TEI file featuring its own `<header>` and `<body>`. These files will then be merged into one single file that spans the entire book using the `<TEIcorpus>` element.
 
 Although describing a book as a corpus may seem counter-intuitive, we find this approach particularly interesting. Not only it puts emphasis on the modular nature of academic publication (especially, but not solely, of edited books) but it also makes possible to retain all section-level metadata right at the start of the content they refer to. This is particular important as each chapter may be authored by a different group and may be licensed differently from other sections and from the book as a whole.
 
