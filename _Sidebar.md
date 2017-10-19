@@ -8,6 +8,4 @@
 
 4. [Object metadata](https://github.com/OpenBookPublishers/XML-last/wiki/Object-metadata)
 
-5. [Extracting citation data for submission to CrossRef's cited-by service](https://github.com/OpenBookPublishers/XML-last/wiki/Extracting-citation-data)
-
-6. [The TEI simplePrint schema](https://github.com/OpenBookPublishers/XML-last/wiki/TEI-simplePrint)
+5. [The TEI simplePrint schema](https://github.com/OpenBookPublishers/XML-last/wiki/TEI-simplePrint)
