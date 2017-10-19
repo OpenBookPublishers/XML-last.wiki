@@ -4,7 +4,7 @@ This external file needs to follow the CrossRef schema, version 4.3.5 or newer (
 
 The script governing conversion to XML plucks each DOI included in the book content and tries to match it with one of the DOIs recorded in the metadata file. If the matching is successful, information such as title, contributors and license are extracted from the metadata file and used to populate the XML header. This method proves quite useful to spot any errors or mismatch that may have occurred between each DOI as printed in the book and as deposited to CrossRef.
 
-The following book-level data must be provided in order to produce valid TEI XML files:
+The following book-level data must be provided:
 * `<contributors>` (`<person_name>` must contain both `<given_name>` and `<surname>`)
 * `<title>`
 * `<publication_date>` (must contain both `<month>` and `<year>`)
