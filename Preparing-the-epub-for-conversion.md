@@ -24,6 +24,7 @@ ch1 | Chapter 1
 [ch2] | [Chapter 2]
 [ch3] | [Chapter 3]
 [chN] | [Chapter N]
+[endnotes] | [Endnotes]
 [bibliography] | [Bibliography]
 [index] | [Index]
 back-page | Back page
