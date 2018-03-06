@@ -119,6 +119,8 @@ index-lev1 | Any other main entry in index
 index-lev2 | Sub-entry in index (level 1)
 index-lev3 | Sub-entry in index (level 2)
 index-lev4 | Sub-entry in index (level 3)
+code-first-para | The first and following lines in a block of code from a programming language
+code-other-para	
 highlighted-first-para | The first and following paragraphs in a block that stands out from the surrounding text but is not described by any of the styles above 
 highlighted-other-para	
 break | Any sequence of characters (eg ****, or ~~~) that breaks the text flow without starting a new section
