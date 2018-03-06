@@ -47,6 +47,7 @@ bolditalic | Bolded, italicised text
 superscript | Superscript text (including footnote markers)
 superscript-italic | Superscript, italicised text
 subscript | Subscript text
+subscript-italic | Subscript, italicised text
 smaller | Smaller text (for any reasons)
 times-new-roman | Times New Roman font face (used for glyphs that do not exist in Palatino)
 times-new-roman-italic | as above, italicised
